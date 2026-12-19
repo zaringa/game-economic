@@ -6,5 +6,5 @@ class ItemCreate(BaseModel):
     base_price: Decimal
     current_price: Decimal | None = None
     quantity: int
-    quantity_sold: int 
+    quantity_sold: int | None = 0
     tier: int
